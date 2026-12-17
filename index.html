@@ -4,425 +4,553 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cámara de Comercio Venezuela · Emiratos Árabes Unidos</title>
-<meta name="description" content="Cámara de Comercio Venezuela · Emiratos Árabes Unidos: acompañamiento para abrir mercado, formalizar operaciones y construir alianzas entre ambos países.">
-<meta name="theme-color" content="#0C1430">
+<meta name="description" content="Cámara de Comercio Venezuela · Emiratos Árabes Unidos: apertura de mercado, formalización documental, misiones comerciales y acompañamiento legal y logístico entre Caracas y Abu Dabi.">
 <meta property="og:title" content="Cámara de Comercio Venezuela · Emiratos Árabes Unidos">
 <meta property="og:description" content="El puente comercial entre Venezuela y los Emiratos Árabes Unidos.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://caveneau.org/">
+<link rel="canonical" href="https://caveneau.org/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --navy:#0C1430;
-  --navy-2:#111B3C;
-  --ink:#101527;
-  --ivory:#F7F5F0;
-  --paper:#FFFFFF;
-  --gold:#B4943C;
-  --gold-2:#C9A961;
-  --slate:#4A5163;
-  --slate-2:#6E7488;
-  --line:rgba(12,20,48,.12);
-  --line-dark:rgba(255,255,255,.14);
-  --max:1180px;
-}
+  :root{
+    --azul:#0C1430; --azul-2:#182450; --dorado:#B4943C; --dorado-claro:#D9C48A;
+    --gris:#4A5163; --arena:#F7F5F0; --linea:#E2DDD1; --blanco:#FFFFFF;
+    --serif:'Lato','Helvetica Neue',Arial,sans-serif;
+    --sans:'Lato','Helvetica Neue',Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-weight:400;margin:0;background:var(--blanco);color:var(--azul);font-family:var(--serif);font-size:18px;line-height:1.62;-webkit-font-smoothing:antialiased}
+  img,svg{max-width:100%}
+  a{color:var(--azul)}
+  .wrap{width:min(1120px,92vw);margin:0 auto}
+  .eyebrow{font-family:var(--sans);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--dorado);margin:0 0 14px}
+  h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.015em;margin:0}
+  h2{font-size:clamp(1.9rem,3.4vw,2.9rem);line-height:1.15}
+  h3{font-size:1.25rem;line-height:1.3}
+  p{margin:0 0 1.05em;color:var(--gris)}
+  .lead{font-size:1.12rem;font-weight:400}
 
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  margin:0;
-  font-family:'Lato','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;
-  color:var(--ink);
-  background:var(--ivory);
-  -webkit-font-smoothing:antialiased;
-  line-height:1.65;
-  font-size:17px;
-}
-img,svg{display:block;max-width:100%}
-a{color:inherit;text-decoration:none}
-h1,h2,h3,h4{margin:0;line-height:1.12;font-weight:900;letter-spacing:-.015em}
-p{margin:0}
-ul{margin:0;padding:0;list-style:none}
+  /* ---------- header ---------- */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:saturate(180%) blur(8px);border-bottom:1px solid var(--linea)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px 0}
+  .brand{display:flex;align-items:center;gap:13px;text-decoration:none;color:var(--azul)}
+  .brand .mark{width:72px;height:72px;flex:0 0 auto}
+  .brand .txt{display:flex;flex-direction:column;line-height:1.15}
+  .brand .t1{font-family:var(--sans);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--dorado)}
+  .brand .t2{font-size:1.02rem;letter-spacing:.01em}
+  nav ul{display:flex;align-items:center;gap:26px;list-style:none;margin:0;padding:0}
+  nav a{font-family:var(--sans);font-size:.84rem;letter-spacing:.03em;text-decoration:none;color:var(--azul);opacity:.85}
+  nav a:hover{opacity:1;color:var(--dorado)}
+  .btn{display:inline-block;font-family:var(--sans);font-size:.85rem;letter-spacing:.04em;text-decoration:none;padding:12px 22px;border-radius:2px;border:1px solid var(--azul);transition:.2s}
+  .btn-solid{background:var(--azul);color:#fff}
+  .btn-solid:hover{background:var(--azul-2)}
+  .btn-line{color:var(--azul);background:transparent}
+  .btn-line:hover{background:var(--arena)}
+  .btn-gold{background:var(--dorado);border-color:var(--dorado);color:#0C1430}
+  .btn-gold:hover{filter:brightness(1.07)}
 
-.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(20px,5vw,40px)}
-.eyebrow{
-  font-size:11px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;
-  color:var(--gold);margin:0 0 18px;
-}
-.eyebrow.on-dark{color:var(--gold-2)}
-.rule{width:56px;height:2px;background:var(--gold);border:0;margin:28px 0}
+  /* ---------- hero ---------- */
+  .hero{padding:clamp(54px,9vw,104px) 0 clamp(40px,6vw,72px);background:linear-gradient(180deg,var(--arena),#fff 78%);border-bottom:1px solid var(--linea)}
+  .hero h1{font-size:clamp(2.05rem,4.6vw,3.45rem);line-height:1.12;max-width:24ch;font-weight:600}
+  .hero h1 em{font-style:normal;color:var(--dorado)}
+  .hero p{max-width:56ch;margin-top:22px;font-size:1.13rem}
+  .hero .acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .hero-grid{display:grid;grid-template-columns:1.45fr .85fr;gap:clamp(24px,4vw,56px);align-items:center}
+  .hero-mark{justify-self:center}
+  .hero-mark .mark-hero{width:clamp(150px,18vw,250px);height:auto;}
+  .hero .ficha{display:flex;flex-wrap:wrap;gap:26px;margin-top:44px;padding-top:24px;border-top:1px solid var(--linea);font-family:var(--sans);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gris)}
 
-/* ---------- botones ---------- */
-.btn{
-  display:inline-flex;align-items:center;gap:10px;
-  padding:15px 26px;border-radius:2px;
-  font-size:13.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
-  border:1px solid transparent;transition:transform .25s ease,background .25s ease,color .25s ease,border-color .25s ease;
-}
-.btn-gold{background:var(--gold);color:#fff}
-.btn-gold:hover{background:#a2852f;transform:translateY(-2px)}
-.btn-ghost{border-color:rgba(255,255,255,.35);color:#fff}
-.btn-ghost:hover{border-color:var(--gold);color:var(--gold-2);transform:translateY(-2px)}
-.btn-ink{border-color:rgba(12,20,48,.25);color:var(--navy)}
-.btn-ink:hover{background:var(--navy);color:#fff;border-color:var(--navy);transform:translateY(-2px)}
-.btn-sm{padding:11px 18px;font-size:11.5px;letter-spacing:.14em}
+  /* ---------- secciones ---------- */
+  section{padding:clamp(50px,7vw,84px) 0}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,68px);align-items:start}
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--linea);border:1px solid var(--linea);margin-top:38px}
+  .grid-2 > div{background:#fff;padding:30px 28px}
+  .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:38px}
+  .card{border-top:2px solid var(--dorado);padding-top:18px}
+  .num{font-family:var(--sans);font-size:.72rem;letter-spacing:.18em;color:var(--dorado);display:block;margin-bottom:10px}
+  .lista-check{list-style:none;margin:22px 0 0;padding:0}
+  .lista-check li{position:relative;padding-left:26px;margin-bottom:12px;color:var(--gris);font-size:1rem}
+  .lista-check li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:1px;background:var(--dorado)}
+  .pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--linea);border:1px solid var(--linea);margin-top:38px}
+  .pasos > div{background:#fff;padding:32px 28px}
+  .banda{background:var(--azul);color:#fff}
+  .banda h2,.banda h3{color:#fff}
+  .banda p{color:rgba(255,255,255,.78)}
+  .banda .eyebrow{color:var(--dorado-claro)}
 
-/* ---------- header ---------- */
-.hd{position:sticky;top:0;z-index:50;background:rgba(12,20,48,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(180,148,60,.28)}
-.hd-in{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:82px}
-.brand{display:flex;align-items:center;gap:14px;color:#fff}
-.brand svg{width:46px;height:46px;color:var(--gold);flex:0 0 auto}
-.brand b{display:block;font-size:13px;font-weight:700;letter-spacing:.16em;line-height:1.2}
-.brand small{display:block;font-size:9.5px;letter-spacing:.16em;color:var(--gold-2);text-transform:uppercase;margin-top:5px}
-.nav{display:flex;align-items:center;gap:30px}
-.nav a.lk{font-size:13px;letter-spacing:.06em;color:rgba(255,255,255,.82);padding:6px 0;border-bottom:1px solid transparent}
-.nav a.lk:hover{color:#fff;border-bottom-color:var(--gold)}
-.mnav{display:none;position:relative;color:#fff}
-.mnav summary{list-style:none;cursor:pointer;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;padding:10px 14px;border:1px solid rgba(255,255,255,.3)}
-.mnav summary::-webkit-details-marker{display:none}
-.mnav-panel{position:absolute;right:0;top:calc(100% + 10px);min-width:240px;background:var(--navy);border:1px solid rgba(180,148,60,.35);padding:10px;display:grid;gap:2px;box-shadow:0 24px 50px rgba(0,0,0,.35)}
-.mnav-panel a{padding:12px 14px;font-size:14px;color:rgba(255,255,255,.9)}
-.mnav-panel a:hover{background:rgba(255,255,255,.06);color:#fff}
+  /* ---------- afiliación ---------- */
+  #afiliacion{background:var(--arena);border-top:1px solid var(--linea);border-bottom:1px solid var(--linea)}
+  .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px;margin-top:8px}
+  .campo{display:flex;flex-direction:column;gap:7px}
+  .campo.full{grid-column:1 / -1}
+  label{font-family:var(--sans);font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--azul);opacity:.8}
+  input,select,textarea{font-family:var(--sans);font-size:.95rem;color:var(--azul);background:#fff;border:1px solid var(--linea);border-radius:2px;padding:12px 13px;width:100%}
+  input:focus,select,textarea:focus{outline:none;border-color:var(--dorado)}
+  textarea{min-height:120px;resize:vertical}
+  .nota{font-family:var(--sans);font-size:.8rem;color:var(--gris);margin-top:16px}
+  .requisitos{background:#fff;border:1px solid var(--linea);padding:32px 30px}
+  .requisitos h3{margin-bottom:14px}
 
-/* ---------- hero ---------- */
-.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden}
-.hero::before{
-  content:"";position:absolute;inset:0;
-  background:
-    radial-gradient(900px 520px at 78% 12%,rgba(180,148,60,.16),transparent 62%),
-    radial-gradient(700px 500px at 8% 92%,rgba(30,48,96,.55),transparent 65%);
-}
-.hero-in{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(30px,5vw,70px);align-items:center;padding:clamp(56px,8vw,104px) 0 clamp(56px,8vw,96px)}
-.hero h1{font-size:clamp(34px,4.5vw,60px);letter-spacing:-.025em}
-.hero h1 em{font-style:normal;color:var(--gold-2)}
-.hero .lead{margin-top:26px;font-size:clamp(16px,1.25vw,18.5px);line-height:1.7;color:rgba(255,255,255,.76);font-weight:300;max-width:52ch}
-.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
-.hero-meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:40px;padding-top:26px;border-top:1px solid var(--line-dark);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+  /* ---------- junta ---------- */
+  .junta{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+  .junta-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;margin-top:22px;padding:24px 26px;background:var(--arena);border:1px dashed var(--linea)}
+  .junta-cta p{margin:0;font-size:.98rem;max-width:58ch}
+  .hitos{display:grid;gap:20px}
+  .hito{border-top:1px solid rgba(255,255,255,.18);padding-top:16px}
+  .hito .anio{font-family:var(--sans);font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--dorado-claro);display:block;margin-bottom:8px}
+  .hito strong{display:block;font-size:1.05rem;font-weight:600;margin-bottom:6px}
+  .hito p{font-size:.96rem;margin:0}
+  .logo-disc{display:inline-flex;background:var(--arena);border-radius:50%;padding:3px}
+  .persona{border:1px solid var(--linea);padding:26px 24px;background:#fff;display:flex;flex-direction:column;gap:4px}
+  .persona .ini{width:44px;height:44px;border-radius:50%;background:var(--azul);color:#fff;font-family:var(--sans);font-size:.82rem;letter-spacing:.06em;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+  .persona .rol{font-family:var(--sans);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--dorado);margin-top:2px}
+  .persona .nom{font-size:1.12rem}
+  .persona .area{font-family:var(--sans);font-size:.82rem;color:var(--gris);line-height:1.45;margin-top:4px}
+  .persona a{font-family:var(--sans);font-size:.84rem;color:var(--gris);text-decoration:none;border-bottom:1px solid var(--linea);align-self:flex-start;padding-bottom:1px;margin-top:auto;padding-top:12px;word-break:break-all}
+  .persona a:hover{color:var(--dorado);border-color:var(--dorado)}
+  .nota-junta{font-family:var(--sans);font-size:.82rem;color:var(--gris);margin-top:26px;max-width:70ch}
 
-.seal-card{
-  position:relative;border:1px solid rgba(180,148,60,.35);padding:clamp(28px,3.4vw,44px);
-  background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.01));
-  display:grid;justify-items:center;gap:0;text-align:center;
-}
-.seal-card .seal{width:min(230px,58%);color:var(--gold);opacity:.95}
-.seal-card .cap{margin-top:26px;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-2)}
-.seal-card .sep{width:44px;height:1px;background:rgba(180,148,60,.6);margin:20px 0 18px}
-.seal-card .sm{font-size:12.5px;letter-spacing:.1em;color:rgba(255,255,255,.6);line-height:1.9}
+  /* ---------- contacto ---------- */
+  .contacto-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(30px,5vw,64px)}
+  .dato{padding:18px 0;border-bottom:1px solid rgba(255,255,255,.16)}
+  .dato span{display:block;font-family:var(--sans);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--dorado-claro);margin-bottom:6px}
+  .dato a,.dato p{color:#fff;text-decoration:none;margin:0;font-size:1.02rem}
+  .dato a:hover{color:var(--dorado-claro)}
 
-/* ---------- pilares ---------- */
-.pillars{background:#fff;border-bottom:1px solid var(--line)}
-.pillars-in{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
-.pillar{padding:clamp(30px,4vw,52px) clamp(22px,3vw,44px);border-left:1px solid var(--line)}
-.pillar:first-child{border-left:0;padding-left:0}
-.pillar h3{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--navy);font-weight:700;margin-bottom:12px}
-.pillar p{font-size:15px;color:var(--slate);line-height:1.7;font-weight:300}
+  /* ---------- pie ---------- */
+  footer{background:#080F22;color:rgba(255,255,255,.7);padding:52px 0 30px;font-family:var(--sans);font-size:.86rem}
+  .pie{display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:flex-start}
+  .pie .brand{color:#fff}
+  .pie .brand .t2{font-size:.98rem}
+  .pie ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+  .pie a{color:rgba(255,255,255,.72);text-decoration:none}
+  .pie a:hover{color:#fff}
+  .pie li{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px}
+  .pie .mail{color:rgba(255,255,255,.52);font-size:.8rem}
+  .pie .sep{color:rgba(255,255,255,.3)}
+  .legal{margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.76rem;color:rgba(255,255,255,.5)}
 
-/* ---------- sección genérica ---------- */
-.sec{padding:clamp(64px,9vw,120px) 0}
-.sec.ivory{background:var(--ivory)}
-.sec.white{background:#fff}
-.sec.dark{background:var(--navy);color:#fff}
-.sec-h{margin-bottom:clamp(34px,4.6vw,58px);max-width:760px}
-.sec-h h2{font-size:clamp(26px,3.2vw,40px);color:var(--navy);letter-spacing:-.02em}
-.sec.dark .sec-h h2{color:#fff}
-.sec-h p{margin-top:18px;color:var(--slate);font-size:17px;font-weight:300;max-width:62ch}
-.sec.dark .sec-h p{color:rgba(255,255,255,.72)}
-
-.about{display:grid;grid-template-columns:1fr .82fr;gap:clamp(34px,6vw,84px);align-items:start}
-.about p+p{margin-top:18px}
-.about .body p{color:var(--slate);font-weight:300;font-size:17px;line-height:1.78}
-.checks{margin-top:34px;display:grid;gap:2px}
-.checks li{display:flex;gap:14px;align-items:flex-start;padding:16px 20px;background:#fff;border:1px solid var(--line);font-size:14.5px;color:var(--navy);font-weight:700;letter-spacing:.02em}
-.checks li span.n{color:var(--gold);font-size:11px;letter-spacing:.18em;padding-top:3px}
-
-/* ---------- servicios ---------- */
-.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
-.card{background:#fff;padding:clamp(28px,3.6vw,46px);transition:background .3s ease}
-.card:hover{background:#FCFBF8}
-.card .num{font-size:11px;letter-spacing:.22em;color:var(--gold);font-weight:700}
-.card h3{margin:18px 0 12px;font-size:clamp(19px,1.5vw,22px);color:var(--navy);font-weight:900}
-.card p{color:var(--slate);font-size:15.5px;font-weight:300;line-height:1.75}
-
-/* ---------- proceso ---------- */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,3vw,44px)}
-.step{padding-top:26px;border-top:1px solid rgba(180,148,60,.5)}
-.step .k{font-size:11px;letter-spacing:.24em;color:var(--gold-2);font-weight:700}
-.step h3{margin:14px 0 10px;font-size:20px;color:#fff;font-weight:900}
-.step p{color:rgba(255,255,255,.68);font-weight:300;font-size:15px;line-height:1.7}
-
-/* ---------- contacto ---------- */
-.contact{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(34px,5vw,72px)}
-.clist{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
-.crow{background:#fff;padding:24px 26px;display:flex;justify-content:space-between;gap:18px;align-items:baseline;flex-wrap:wrap}
-.crow b{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--slate-2);font-weight:700}
-.crow a,.crow span.v{font-size:17px;color:var(--navy);font-weight:700;letter-spacing:.01em}
-.crow a:hover{color:var(--gold)}
-.cbox{background:var(--navy);color:#fff;padding:clamp(30px,4vw,46px);display:flex;flex-direction:column;justify-content:space-between;gap:30px}
-.cbox h3{font-size:clamp(22px,2.2vw,28px);font-weight:900;line-height:1.25}
-.cbox p{color:rgba(255,255,255,.72);font-weight:300;font-size:15.5px;margin-top:14px;line-height:1.7}
-
-/* ---------- footer ---------- */
-.ft{background:#080D21;color:rgba(255,255,255,.6);padding:clamp(44px,6vw,70px) 0 34px;border-top:1px solid rgba(180,148,60,.25)}
-.ft-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:30px;align-items:flex-start}
-.ft .brand b{font-size:12px}
-.ft-links{display:flex;flex-wrap:wrap;gap:8px 26px;font-size:13px}
-.ft-links a:hover{color:var(--gold-2)}
-.ft-btm{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.42)}
-
-/* ---------- responsive ---------- */
-@media (max-width:980px){
-  .hero-in{grid-template-columns:1fr;padding-top:56px}
-  .seal-card{order:-1;justify-items:start;text-align:left;grid-template-columns:auto 1fr;align-items:center;gap:0 28px}
-  .seal-card .seal{width:118px;grid-row:span 4}
-  .seal-card .sep{margin:14px 0 12px}
-  .about{grid-template-columns:1fr}
-  .grid-2{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr;gap:26px}
-  .contact{grid-template-columns:1fr}
-  .pillars-in{grid-template-columns:1fr}
-  .pillar{border-left:0;border-top:1px solid var(--line);padding-left:0;padding-right:0}
-  .pillar:first-child{border-top:0}
-}
-@media (max-width:880px){
-  .nav{display:none}
-  .mnav{display:block}
-  .hd-in{min-height:70px}
-}
-@media (max-width:560px){
-  body{font-size:16px}
-  .brand small{display:none}
-  .hero-cta .btn{width:100%;justify-content:center}
-}
-@media print{
-  .hd,.mnav,.hero::before{display:none}
-  body{background:#fff;font-size:11pt}
-  .sec{padding:24px 0}
-  .hero{background:#fff;color:#000}
-  .hero .lead,.hero-meta{color:#333}
-}
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-mark{order:-1;justify-self:start}
+    .hero-mark .mark-hero{width:110px}
+    .cols,.contacto-grid,.form-grid{grid-template-columns:1fr}
+    .grid-4,.pasos,.junta{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:640px){
+    body{font-size:17px}
+    .bar{flex-wrap:wrap}
+    nav{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+    nav ul{display:flex;gap:18px;white-space:nowrap;padding:2px 0 4px}
+    nav a{font-size:.78rem}
+    .grid-2,.grid-4,.pasos,.junta{grid-template-columns:1fr}
+    .brand .mark{width:44px;height:44px}
+    .brand .t2{font-size:.92rem}
+  }
 </style>
 </head>
-<body id="top">
+<body>
 
-<header class="hd">
-  <div class="wrap hd-in">
-    <a class="brand" href="#top" aria-label="Inicio">
-      <svg viewBox="0 0 120 120" role="img" aria-label="Monograma VEN EAU">
-        <circle cx="60" cy="60" r="56" fill="none" stroke="currentColor" stroke-width="1.7"/>
-        <line x1="60" y1="39" x2="60" y2="81" stroke="currentColor" stroke-width="1"/>
-        <text x="41" y="65.4" text-anchor="middle" font-size="15.5" font-weight="700" letter-spacing="1" fill="currentColor">VEN</text>
-        <text x="79" y="65.4" text-anchor="middle" font-size="15.5" font-weight="700" letter-spacing="1" fill="currentColor">EAU</text>
-      </svg>
-      <span><b>CÁMARA DE COMERCIO</b><small>Venezuela · Emiratos Árabes Unidos</small></span>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#inicio">
+      <svg class="mark"  viewBox="0 0 100 100" role="img" aria-label="Cámara de Comercio Venezuela · Emiratos Árabes Unidos">
+        <defs><clipPath id="cir_h"><circle cx="50" cy="50" r="46.2"/></clipPath></defs>
+        <g clip-path="url(#cir_h)">
+        <path d="M50.00,4.00 A46,46 0 0 0 50.00,96.00 L50.00,91.50 A41.5,41.5 0 0 1 50.00,8.50 Z" fill="#FCD116"/>
+        <path d="M50.00,8.50 A41.5,41.5 0 0 0 50.00,91.50 L50.00,87.00 A37,37 0 0 1 50.00,13.00 Z" fill="#00247D"/>
+        <path d="M50.00,13.00 A37,37 0 0 0 50.00,87.00 L50.00,82.50 A32.5,32.5 0 0 1 50.00,17.50 Z" fill="#CF142B"/>
+        <g fill="#FFFFFF"><circle cx="43.18" cy="11.35" r="1.5"/><circle cx="30.38" cy="16.01" r="1.5"/><circle cx="19.93" cy="24.77" r="1.5"/><circle cx="13.12" cy="36.58" r="1.5"/><circle cx="13.12" cy="63.42" r="1.5"/><circle cx="19.93" cy="75.23" r="1.5"/><circle cx="30.37" cy="83.99" r="1.5"/><circle cx="43.18" cy="88.65" r="1.5"/></g>
+        <path d="M50.00,96.00 A46,46 0 0 0 50.00,4.00 L50.00,8.50 A41.5,41.5 0 0 1 50.00,91.50 Z" fill="#00732F"/>
+        <path d="M50.00,91.50 A41.5,41.5 0 0 0 50.00,8.50 L50.00,13.00 A37,37 0 0 1 50.00,87.00 Z" fill="#FFFFFF"/>
+        <path d="M50.00,87.00 A37,37 0 0 0 50.00,13.00 L50.00,17.50 A32.5,32.5 0 0 1 50.00,82.50 Z" fill="#04070F"/>
+        <path d="M56.40,4.45 A46,46 0 0 0 43.60,4.45 L45.48,17.82 A32.5,32.5 0 0 1 54.52,17.82 Z" fill="#CF142B"/>
+        <path d="M43.60,95.55 A46,46 0 0 0 56.40,95.55 L54.52,82.18 A32.5,32.5 0 0 1 45.48,82.18 Z" fill="#CF142B"/>
+        <circle cx="50" cy="50" r="32.5" fill="#FFFFFF"/>
+        </g>
+        <text x="50" y="53.2" text-anchor="middle" font-family="Lato,Arial,Helvetica,sans-serif" font-weight="700" font-size="8.6" letter-spacing=".6" fill="#1B3560">VEN / EAU</text>
+        <rect x="38.5" y="58.2" width="23" height="0.9" fill="#9AA0AA"/>
+      </svg></span>
+      <span class="txt">
+        <span class="t1">Cámara de Comercio</span>
+        <span class="t2">Venezuela · Emiratos Árabes Unidos</span>
+      </span>
     </a>
-
-    <nav class="nav" aria-label="Navegación principal">
-      <a class="lk" href="#nosotros">Quiénes somos</a>
-      <a class="lk" href="#servicios">Servicios</a>
-      <a class="lk" href="#proceso">Cómo trabajamos</a>
-      <a class="lk" href="#contacto">Contacto</a>
-      <a class="btn btn-gold btn-sm" href="https://wa.me/584242297427" target="_blank" rel="noopener">WhatsApp</a>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="#quienes-somos">Quiénes somos</a></li>
+        <li><a href="#proyecto">El proyecto</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#como-trabajamos">Cómo trabajamos</a></li>
+        <li><a href="#afiliacion">Afiliación</a></li>
+        <li><a href="#junta">Comité Organizador</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
     </nav>
-
-    <details class="mnav">
-      <summary>Menú</summary>
-      <div class="mnav-panel">
-        <a href="#nosotros">Quiénes somos</a>
-        <a href="#servicios">Servicios</a>
-        <a href="#proceso">Cómo trabajamos</a>
-        <a href="#contacto">Contacto</a>
-        <a href="https://wa.me/584242297427" target="_blank" rel="noopener">WhatsApp</a>
-      </div>
-    </details>
   </div>
 </header>
 
-<main>
+<main id="inicio">
 
-  <section class="hero">
-    <div class="wrap hero-in">
-      <div>
-        <p class="eyebrow on-dark">Cámara de Comercio · Venezuela · EAU</p>
-        <h1>El puente comercial entre <em>Venezuela</em> y los <em>Emiratos Árabes Unidos</em></h1>
-        <p class="lead">Acompañamos a empresas venezolanas y emiratíes en la apertura de mercado, la formalización de sus operaciones y la construcción de alianzas que se sostienen en el tiempo.</p>
-        <div class="hero-cta">
-          <a class="btn btn-gold" href="https://wa.me/584242297427" target="_blank" rel="noopener">Hablar por WhatsApp</a>
-          <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
-        </div>
-        <div class="hero-meta">
-          <span>Caracas · Venezuela</span>
-          <span>Comercio bilateral</span>
-          <span>Acompañamiento</span>
-        </div>
-      </div>
-
-      <div class="seal-card">
-        <svg class="seal" viewBox="0 0 120 120" role="img" aria-label="Sello VEN EAU">
-          <circle cx="60" cy="60" r="56" fill="none" stroke="currentColor" stroke-width="1.1"/>
-          <circle cx="60" cy="60" r="49" fill="none" stroke="currentColor" stroke-width=".5" opacity=".55"/>
-          <line x1="60" y1="41" x2="60" y2="79" stroke="currentColor" stroke-width=".8"/>
-          <text x="42.5" y="65.6" text-anchor="middle" font-size="13" font-weight="700" letter-spacing=".8" fill="currentColor">VEN</text>
-          <text x="77.5" y="65.6" text-anchor="middle" font-size="13" font-weight="700" letter-spacing=".8" fill="currentColor">EAU</text>
-        </svg>
-        <p class="cap">Venezuela · Emiratos Árabes Unidos</p>
-        <div class="sep"></div>
-        <p class="sm">Torre Empresarial Senderos, Piso 7<br>Los Cortijos 1071 · Caracas</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="pillars" aria-label="Pilares de trabajo">
-    <div class="wrap pillars-in">
-      <article class="pillar">
-        <h3>Mercado</h3>
-        <p>Lectura del entorno comercial y regulatorio en ambos países, para decidir con información y no con intuición.</p>
-      </article>
-      <article class="pillar">
-        <h3>Acompañamiento</h3>
-        <p>Orientación documental, legal y aduanal en cada etapa, antes de que el expediente salga del país.</p>
-      </article>
-      <article class="pillar">
-        <h3>Red</h3>
-        <p>Contactos presentados y verificados: contrapartes, socios locales y autoridades con nombre y apellido.</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="sec ivory" id="nosotros">
+  <div class="hero">
     <div class="wrap">
-      <div class="about">
-        <div class="body">
-          <p class="eyebrow">Quiénes somos</p>
-          <h2 style="font-size:clamp(26px,3.2vw,40px);color:var(--navy);letter-spacing:-.02em">Una cámara para hacer negocios, no solo para anunciarlos.</h2>
-          <hr class="rule">
-          <p>La Cámara de Comercio Venezuela · Emiratos Árabes Unidos existe para ordenar y facilitar el comercio entre dos mercados que se buscan pero que rara vez se encuentran con la información correcta: identificar oportunidades reales, verificar contrapartes y acompañar cada operación hasta que queda formalizada.</p>
-          <p>Trabajamos con empresas exportadoras, importadores, inversionistas y profesionales que necesitan un interlocutor serio en ambos extremos de la ruta —no un directorio de contactos, sino una contraparte que responda cuando la operación se complica.</p>
-        </div>
+      <div class="hero-grid">
         <div>
-          <ul class="checks">
-            <li><span class="n">01</span> Interlocución institucional en Venezuela y en los EAU</li>
-            <li><span class="n">02</span> Verificación de contrapartes antes de firmar</li>
-            <li><span class="n">03</span> Acompañamiento documental y aduanal</li>
-            <li><span class="n">04</span> Agendas comerciales con reuniones concretas</li>
-          </ul>
+          <p class="eyebrow">Cámara de Comercio · Venezuela · EAU</p>
+          <h1>El puente comercial entre <em>Venezuela</em> y los <em>Emiratos&nbsp;Árabes&nbsp;Unidos</em></h1>
+          <p>Acompañamos a empresas venezolanas y emiratíes en la apertura de mercado, la formalización de sus operaciones y la construcción de alianzas que se sostienen en el tiempo. Hoy estamos en pleno proceso de construcción de ese puente: abrimos primero en Caracas, en enero de 2027, y después en Abu Dabi, en el segundo trimestre de 2027.</p>
+          <div class="acciones">
+            <a class="btn btn-solid" href="https://wa.me/584242297427" target="_blank" rel="noopener">Hablar por WhatsApp</a>
+            <a class="btn btn-line" href="#servicios">Ver servicios</a>
+          </div>
+        </div>
+        <div class="hero-mark">
+          <svg class="mark-hero"  viewBox="0 0 100 100" role="img" aria-label="Cámara de Comercio Venezuela · Emiratos Árabes Unidos">
+        <defs><clipPath id="cir_hero"><circle cx="50" cy="50" r="46.2"/></clipPath></defs>
+        <g clip-path="url(#cir_hero)">
+        <path d="M50.00,4.00 A46,46 0 0 0 50.00,96.00 L50.00,91.50 A41.5,41.5 0 0 1 50.00,8.50 Z" fill="#FCD116"/>
+        <path d="M50.00,8.50 A41.5,41.5 0 0 0 50.00,91.50 L50.00,87.00 A37,37 0 0 1 50.00,13.00 Z" fill="#00247D"/>
+        <path d="M50.00,13.00 A37,37 0 0 0 50.00,87.00 L50.00,82.50 A32.5,32.5 0 0 1 50.00,17.50 Z" fill="#CF142B"/>
+        <g fill="#FFFFFF"><circle cx="43.18" cy="11.35" r="1.5"/><circle cx="30.38" cy="16.01" r="1.5"/><circle cx="19.93" cy="24.77" r="1.5"/><circle cx="13.12" cy="36.58" r="1.5"/><circle cx="13.12" cy="63.42" r="1.5"/><circle cx="19.93" cy="75.23" r="1.5"/><circle cx="30.37" cy="83.99" r="1.5"/><circle cx="43.18" cy="88.65" r="1.5"/></g>
+        <path d="M50.00,96.00 A46,46 0 0 0 50.00,4.00 L50.00,8.50 A41.5,41.5 0 0 1 50.00,91.50 Z" fill="#00732F"/>
+        <path d="M50.00,91.50 A41.5,41.5 0 0 0 50.00,8.50 L50.00,13.00 A37,37 0 0 1 50.00,87.00 Z" fill="#FFFFFF"/>
+        <path d="M50.00,87.00 A37,37 0 0 0 50.00,13.00 L50.00,17.50 A32.5,32.5 0 0 1 50.00,82.50 Z" fill="#04070F"/>
+        <path d="M56.40,4.45 A46,46 0 0 0 43.60,4.45 L45.48,17.82 A32.5,32.5 0 0 1 54.52,17.82 Z" fill="#CF142B"/>
+        <path d="M43.60,95.55 A46,46 0 0 0 56.40,95.55 L54.52,82.18 A32.5,32.5 0 0 1 45.48,82.18 Z" fill="#CF142B"/>
+        <circle cx="50" cy="50" r="32.5" fill="#FFFFFF"/>
+        </g>
+        <text x="50" y="53.2" text-anchor="middle" font-family="Lato,Arial,Helvetica,sans-serif" font-weight="700" font-size="8.6" letter-spacing=".6" fill="#1B3560">VEN / EAU</text>
+        <rect x="38.5" y="58.2" width="23" height="0.9" fill="#9AA0AA"/>
+      </svg>
+        </div>
+      </div>
+      <div class="ficha">
+        <span>Caracas · Venezuela</span>
+        <span>Abu Dabi · EAU</span>
+        <span>Apertura Caracas · enero 2027</span>
+        <span>Apertura Abu Dabi · 2T 2027</span>
+      </div>
+    </div>
+  </div>
+
+  <section id="quienes-somos">
+    <div class="wrap cols">
+      <div>
+        <p class="eyebrow">Quiénes somos</p>
+        <h2>Una cámara para hacer negocios, no solo para anunciarlos.</h2>
+        <ul class="lista-check">
+          <li>Interlocución institucional en Venezuela y en los EAU</li>
+          <li>Verificación de contrapartes antes de firmar</li>
+          <li>Acompañamiento documental y aduanal</li>
+          <li>Agendas comerciales con reuniones concretas</li>
+        </ul>
+      </div>
+      <div>
+        <p class="lead">La Cámara de Comercio Venezuela · Emiratos Árabes Unidos existe para ordenar y facilitar el comercio entre dos mercados que se buscan pero que rara vez se encuentran con la información correcta: identificar oportunidades reales, verificar contrapartes y acompañar cada operación hasta que queda formalizada.</p>
+        <p>Trabajamos con empresas exportadoras, importadores, inversionistas y profesionales que necesitan un interlocutor serio en ambos extremos de la ruta —no un directorio de contactos, sino una contraparte que responda cuando la operación se complica.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="proyecto" class="banda">
+    <div class="wrap cols">
+      <div>
+        <p class="eyebrow">Estado del proyecto</p>
+        <h2>Un puente en construcción, con la agenda de 2027 en preparación.</h2>
+        <p style="margin-top:20px">La Cámara está en pleno proceso de constitución. La secuencia está definida: <strong style="color:#fff">primero abrimos en Caracas, durante enero de 2027</strong>, y después en Abu Dabi, en el segundo trimestre de 2027. En paralelo preparamos la agenda de eventos y misiones comerciales que cambiarán la forma en que las empresas venezolanas y emiratíes se encuentran.</p>
+        <p>Afiliarse ahora es entrar con la estructura ya armada, no después.</p>
+        <a class="btn btn-gold" href="#afiliacion" style="margin-top:8px">Ver afiliación</a>
+      </div>
+      <div class="hitos">
+        <div class="hito">
+          <span class="anio">2026 · Constitución</span>
+          <strong>Junta directiva en constitución</strong>
+          <p>Estamos constituyendo la junta directiva, con los cargos y los correos institucionales de cada área.</p>
+        </div>
+        <div class="hito">
+          <span class="anio">Enero 2027 · Caracas</span>
+          <strong>Primera apertura</strong>
+          <p>Abrimos en Caracas: atención directa, afiliación y acompañamiento desde el primer día.</p>
+        </div>
+        <div class="hito">
+          <span class="anio">2T 2027 · Abu Dabi</span>
+          <strong>Segunda apertura</strong>
+          <p>Apertura de la sede en los EAU con enlace gubernamental y agenda de contrapartes.</p>
+        </div>
+        <div class="hito">
+          <span class="anio">2027 · Agenda</span>
+          <strong>Eventos y misiones</strong>
+          <p>Encuentros y misiones comerciales con contrapartes verificadas en ambos mercados.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="sec white" id="servicios">
+  <section id="servicios">
     <div class="wrap">
-      <div class="sec-h">
-        <p class="eyebrow">Servicios</p>
-        <h2>Lo que hacemos, en concreto</h2>
-        <p>Cuatro frentes de trabajo que se combinan según el punto en el que esté tu empresa: explorar, formalizar, reunirse o ejecutar.</p>
-      </div>
-
+      <p class="eyebrow">Servicios</p>
+      <h2>Lo que hacemos, en concreto</h2>
+      <p style="max-width:64ch;margin-top:18px">Cuatro frentes de trabajo que se combinan según el punto en el que esté tu empresa: explorar, formalizar, reunirse o ejecutar.</p>
       <div class="grid-2">
-        <article class="card">
-          <p class="num">01</p>
+        <div>
+          <span class="num">01</span>
           <h3>Apertura de mercado</h3>
           <p>Investigación de demanda, competencia y precios para confirmar si tu producto tiene espacio real en el mercado emiratí antes de invertir en viajes, ferias o registros.</p>
-        </article>
-        <article class="card">
-          <p class="num">02</p>
+        </div>
+        <div>
+          <span class="num">02</span>
           <h3>Formalización y documentación</h3>
           <p>Revisión de requisitos, certificados, traducciones y registros para que el expediente llegue completo a destino y no se detenga en la aduana.</p>
-        </article>
-        <article class="card">
-          <p class="num">03</p>
+        </div>
+        <div>
+          <span class="num">03</span>
           <h3>Misiones comerciales y agendas</h3>
           <p>Agendas de reuniones con contrapartes preseleccionadas y verificadas. Menos contactos, mejor elegidos, con objetivo claro en cada encuentro.</p>
-        </article>
-        <article class="card">
-          <p class="num">04</p>
+        </div>
+        <div>
+          <span class="num">04</span>
           <h3>Acompañamiento legal y logístico</h3>
           <p>Coordinación con despachos, agentes aduanales y operadores logísticos en ambos extremos de la ruta, con seguimiento hasta el cierre de la operación.</p>
-        </article>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="sec dark" id="proceso">
+  <section id="como-trabajamos">
     <div class="wrap">
-      <div class="sec-h">
-        <p class="eyebrow on-dark">Cómo trabajamos</p>
-        <h2>Tres pasos, sin vueltas</h2>
-        <p>El proceso es corto a propósito: primero se entiende el negocio, después se define la ruta y solo entonces se ejecuta.</p>
-      </div>
-      <div class="steps">
-        <article class="step">
-          <p class="k">Paso 01</p>
-          <h3>Diagnóstico</h3>
-          <p>Revisamos producto, capacidad de producción, precios y expectativas. Si el mercado no es el adecuado, lo decimos en esta etapa.</p>
-        </article>
-        <article class="step">
-          <p class="k">Paso 02</p>
-          <h3>Ruta de entrada</h3>
-          <p>Definimos el canal, el tipo de socio y los requisitos documentales que hay que cumplir para operar con seguridad.</p>
-        </article>
-        <article class="step">
-          <p class="k">Paso 03</p>
-          <h3>Ejecución acompañada</h3>
-          <p>Coordinamos reuniones, documentos y logística, y damos seguimiento hasta que la operación queda cerrada.</p>
-        </article>
+      <p class="eyebrow">Cómo trabajamos</p>
+      <h2>Tres pasos, sin vueltas</h2>
+      <p style="max-width:64ch;margin-top:18px">El proceso es corto a propósito: primero se entiende el negocio, después se define la ruta y solo entonces se ejecuta.</p>
+      <div class="pasos">
+        <div><span class="num">Paso 01</span><h3>Diagnóstico</h3><p>Revisamos producto, capacidad de producción, precios y expectativas. Si el mercado no es el adecuado, lo decimos en esta etapa.</p></div>
+        <div><span class="num">Paso 02</span><h3>Ruta de entrada</h3><p>Definimos el canal, el tipo de socio y los requisitos documentales que hay que cumplir para operar con seguridad.</p></div>
+        <div><span class="num">Paso 03</span><h3>Ejecución acompañada</h3><p>Coordinamos reuniones, documentos y logística, y damos seguimiento hasta que la operación queda cerrada.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="sec ivory" id="contacto">
+  <section id="afiliacion">
+    <div class="wrap cols">
+      <div>
+        <p class="eyebrow">Afiliación</p>
+        <h2>Suma tu empresa a la Cámara</h2>
+        <div class="requisitos" style="margin-top:26px">
+          <h3>Datos básicos que pedimos</h3>
+          <ul class="lista-check" style="margin-top:14px">
+            <li>Nombre y apellido del representante</li>
+            <li>Razón social de la empresa</li>
+            <li>País de operación y sector</li>
+            <li>Correo electrónico y teléfono de contacto</li>
+            <li>Breve descripción de lo que la empresa hace o busca</li>
+          </ul>
+          <p style="margin:18px 0 0;font-size:.95rem">Con esos datos preparamos el expediente de admisión y te enviamos por correo el proceso, los recaudos y las condiciones de membresía. No hay cuota publicada aquí: cada caso se evalúa antes de afiliar.</p>
+        </div>
+      </div>
+      <div>
+        <h3 style="margin-bottom:6px">Solicitud de afiliación</h3>
+        <p style="font-size:.95rem">Completa los campos y se abrirá tu correo con la solicitud ya redactada, dirigida a <strong>membresias@caveneau.org</strong>.</p>
+        <form action="mailto:membresias@caveneau.org?subject=Solicitud%20de%20afiliaci%C3%B3n%20a%20la%20C%C3%A1mara" method="post" enctype="text/plain" class="form-grid">
+          <div class="campo full">
+            <label for="nombre">Nombre y apellido</label>
+            <input id="nombre" name="Nombre y apellido" type="text" autocomplete="name" required>
+          </div>
+          <div class="campo">
+            <label for="empresa">Empresa</label>
+            <input id="empresa" name="Empresa" type="text" autocomplete="organization" required>
+          </div>
+          <div class="campo">
+            <label for="pais">País</label>
+            <input id="pais" name="Pais" type="text" autocomplete="country-name" required>
+          </div>
+          <div class="campo">
+            <label for="sector">Sector</label>
+            <select id="sector" name="Sector" required>
+              <option value="" selected>Selecciona</option>
+              <option>Alimentos y bebidas</option>
+              <option>Agroindustria</option>
+              <option>Construcción y materiales</option>
+              <option>Salud y farmacéutica</option>
+              <option>Logística y transporte</option>
+              <option>Servicios profesionales</option>
+              <option>Tecnología</option>
+              <option>Energía</option>
+              <option>Comercio general</option>
+              <option>Otro</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="correo">Correo electrónico</label>
+            <input id="correo" name="Correo" type="email" autocomplete="email" required>
+          </div>
+          <div class="campo full">
+            <label for="telefono">Teléfono</label>
+            <input id="telefono" name="Telefono" type="tel" autocomplete="tel" placeholder="+58 ... / +971 ...">
+          </div>
+          <div class="campo full">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="Mensaje" placeholder="Qué hace tu empresa y qué busca en el mercado emiratí o venezolano."></textarea>
+          </div>
+          <div class="campo full">
+            <button class="btn btn-gold" type="submit" style="cursor:pointer;border:0">Enviar solicitud por correo</button>
+          </div>
+        </form>
+        <p class="nota">Si tu programa de correo no se abre, escribe directamente a <a href="mailto:membresias@caveneau.org?subject=Solicitud%20de%20afiliaci%C3%B3n">membresias@caveneau.org</a> con esos mismos datos. Respondemos en horario de Caracas y de Abu Dabi.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="junta">
     <div class="wrap">
-      <div class="sec-h">
+      <p class="eyebrow">Comité Organizador</p>
+      <h2>Quién responde, y por qué área</h2>
+      <p style="max-width:66ch;margin-top:18px">El Comité Organizador conduce la Cámara mientras se constituye la junta directiva. Se organiza por cargos y no por personas: cada dirección tiene su correo institucional, para que la respuesta no dependa de que alguien esté disponible.</p>
+      <div class="junta">
+        <div class="persona">
+          <div class="ini">RC</div>
+          <span class="nom">Raúl Chirinos</span>
+          <span class="rol">Presidente del Comité Organizador</span>
+          <span class="area">Presidencia y representación institucional</span>
+          <a href="mailto:direccion@caveneau.org">direccion@caveneau.org</a>
+        </div>
+        <div class="persona">
+          <div class="ini">AP</div>
+          <span class="nom">Alexis Pestano</span>
+          <span class="rol">Vicepresidente</span>
+          <span class="area">Asesoría y coordinación general</span>
+          <a href="mailto:asesoria@caveneau.org">asesoria@caveneau.org</a>
+        </div>
+        <div class="persona">
+          <div class="ini">JI</div>
+          <span class="nom">Juan Alberto Iglesias</span>
+          <span class="rol">Vicepresidente de Relaciones Internacionales</span>
+          <span class="area">Contrapartes y autoridades en ambos países</span>
+          <a href="mailto:internacional@caveneau.org">internacional@caveneau.org</a>
+        </div>
+        <div class="persona">
+          <div class="ini">MH</div>
+          <span class="nom">Mauro Herrera</span>
+          <span class="rol">Director de Innovación, Energía y FINTECH</span>
+          <span class="area">Innovación, energía y servicios financieros digitales</span>
+          <a href="mailto:energia@caveneau.org">energia@caveneau.org</a>
+          <a href="mailto:fintech@caveneau.org" style="margin-top:3px;padding-top:0">fintech@caveneau.org</a>
+        </div>
+        <div class="persona">
+          <div class="ini">DM</div>
+          <span class="nom">David Martínez</span>
+          <span class="rol">Director de Estrategia</span>
+          <span class="area">Lectura de mercado y ruta de entrada</span>
+          <a href="mailto:estrategia@caveneau.org">estrategia@caveneau.org</a>
+        </div>
+        <div class="persona">
+          <div class="ini">AE</div>
+          <span class="nom">Anass El Maktoum</span>
+          <span class="rol">Asesor</span>
+          <span class="area">Asesoría institucional a la Presidencia</span>
+          <a href="mailto:direccion@caveneau.org">direccion@caveneau.org</a>
+        </div>
+        <div class="persona">
+          <div class="ini">BH</div>
+          <span class="nom">Dr. Basem Al Halabi Ghelghein</span>
+          <span class="rol">Director Honorario y Enlace Gubernamental en los EAU</span>
+          <span class="area">Lidera la apertura de la sede en Abu Dabi</span>
+          <a href="mailto:internacional@caveneau.org">internacional@caveneau.org</a>
+        </div>
+        <div class="persona">
+          <div class="ini">AB</div>
+          <span class="nom">Dr. Alexander Blanco</span>
+          <span class="rol">Director Jurídico Honorario</span>
+          <span class="area">Marco legal, contratos y cumplimiento</span>
+          <a href="mailto:juridico@caveneau.org">juridico@caveneau.org</a>
+        </div>
+        <div class="persona">
+          <div class="ini">ST</div>
+          <span class="nom">S Theyab A.N.</span>
+          <span class="rol">Director Internacional Honorario</span>
+          <span class="area">Relación institucional con los EAU</span>
+          <a href="mailto:internacional@caveneau.org">internacional@caveneau.org</a>
+        </div>
+      </div>
+      <div class="junta-cta">
+        <p><strong>Afiliación y membresías.</strong> ¿Quieres sumar tu empresa? Escríbenos y te enviamos los recaudos y las condiciones de admisión.</p>
+        <a class="btn btn-gold" href="mailto:membresias@caveneau.org" style="border:0">Escribir a membresías</a>
+      </div>
+      <p class="nota-junta">Cada correo institucional llega a la persona que ocupa el cargo, no al revés: si cambia el titular, la dirección sigue respondiendo. Las solicitudes de reunión y las comunicaciones de prensa se canalizan por la Presidencia (direccion@caveneau.org). Los directores honorarios no tienen buzón propio: su contacto se gestiona por el área que representan.</p>
+    </div>
+  </section>
+
+  <section id="contacto" class="banda">
+    <div class="wrap contacto-grid">
+      <div>
         <p class="eyebrow">Contacto</p>
         <h2>Hablemos de tu caso</h2>
-        <p>Cuéntanos qué producto o servicio quieres mover y en qué punto estás. Respondemos con una primera lectura del escenario, sin compromiso.</p>
+        <p style="margin-top:18px;max-width:52ch">Cuéntanos qué producto o servicio quieres mover y en qué punto estás. Respondemos con una primera lectura del escenario, sin compromiso.</p>
+        <div class="dato"><span>Correo principal</span><a href="mailto:direccion@caveneau.org">direccion@caveneau.org</a></div>
+        <div class="dato"><span>Afiliación y membresías</span><a href="mailto:membresias@caveneau.org">membresias@caveneau.org</a></div>
+        <div class="dato"><span>Teléfono</span><a href="tel:+584242297427">+58 424 229 7427</a></div>
+        <div class="dato"><span>Oficina</span><p>Torre Empresarial Senderos, Piso 7 · Los Cortijos 1071, Caracas</p></div>
       </div>
-
-      <div class="contact">
-        <div class="clist">
-          <div class="crow"><b>Teléfono</b><a href="tel:+584242297427">+58 424 229 7427</a></div>
-          <div class="crow"><b>Correo</b><a href="mailto:rchirinos@cidcitei.com">rchirinos@cidcitei.com</a></div>
-          <div class="crow"><b>WhatsApp</b><a href="https://wa.me/584242297427" target="_blank" rel="noopener">Escribir ahora</a></div>
-          <div class="crow"><b>Oficina</b><span class="v">Torre Empresarial Senderos, Piso 7 · Los Cortijos 1071, Caracas</span></div>
-        </div>
-
-        <div class="cbox">
-          <div>
-            <p class="eyebrow on-dark">Atención directa</p>
-            <h3>Raúl Chirinos<br>Presidente</h3>
-            <p>La vía más rápida es WhatsApp. Si prefieres el correo, escribe con el asunto “EAU” y el nombre de tu empresa para ubicar el mensaje.</p>
-          </div>
-          <a class="btn btn-gold" href="https://wa.me/584242297427" target="_blank" rel="noopener">Escribir por WhatsApp</a>
-        </div>
+      <div style="padding-top:8px">
+        <p class="eyebrow">Atención directa</p>
+        <h3 style="color:#fff;margin-bottom:6px">Raúl Chirinos</h3>
+        <p style="color:var(--dorado-claro);font-family:var(--sans);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:22px;line-height:1.5">Presidente del Comité Organizador</p>
+        <p style="max-width:40ch">La vía más rápida es WhatsApp. Si prefieres el correo, escribe con el asunto «EAU» y el nombre de tu empresa para ubicar el mensaje.</p>
+        <a class="btn btn-gold" href="https://wa.me/584242297427" target="_blank" rel="noopener" style="margin-top:10px">Escribir por WhatsApp</a>
+        <p style="margin-top:26px;font-size:.85rem;color:rgba(255,255,255,.65)">Horario de atención: lunes a viernes, 8:00 a 17:00 (hora de Caracas). Consultas desde los EAU se responden en horario de Abu Dabi.</p>
       </div>
     </div>
   </section>
 
 </main>
 
-<footer class="ft">
+<footer>
   <div class="wrap">
-    <div class="ft-in">
-      <div class="brand" style="color:#fff">
-        <svg viewBox="0 0 120 120" role="img" aria-label="Monograma VEN EAU" aria-hidden="true">
-          <circle cx="60" cy="60" r="56" fill="none" stroke="currentColor" stroke-width="1.7"/>
-          <line x1="60" y1="39" x2="60" y2="81" stroke="currentColor" stroke-width="1"/>
-          <text x="41" y="65.4" text-anchor="middle" font-size="15.5" font-weight="700" letter-spacing="1" fill="currentColor">VEN</text>
-          <text x="79" y="65.4" text-anchor="middle" font-size="15.5" font-weight="700" letter-spacing="1" fill="currentColor">EAU</text>
-        </svg>
-        <span><b>CÁMARA DE COMERCIO</b><small>Venezuela · Emiratos Árabes Unidos</small></span>
-      </div>
-      <nav class="ft-links" aria-label="Enlaces de pie de página">
-        <a href="#nosotros">Quiénes somos</a>
-        <a href="#servicios">Servicios</a>
-        <a href="#proceso">Cómo trabajamos</a>
-        <a href="#contacto">Contacto</a>
-      </nav>
+    <div class="pie">
+      <a class="brand" href="#inicio">
+        <svg class="mark" width="52" height="52" viewBox="0 0 100 100" role="img" aria-label="Cámara de Comercio Venezuela · Emiratos Árabes Unidos">
+        <defs><clipPath id="cir_f"><circle cx="50" cy="50" r="46.2"/></clipPath></defs>
+        <g clip-path="url(#cir_f)">
+        <path d="M50.00,4.00 A46,46 0 0 0 50.00,96.00 L50.00,91.50 A41.5,41.5 0 0 1 50.00,8.50 Z" fill="#FCD116"/>
+        <path d="M50.00,8.50 A41.5,41.5 0 0 0 50.00,91.50 L50.00,87.00 A37,37 0 0 1 50.00,13.00 Z" fill="#00247D"/>
+        <path d="M50.00,13.00 A37,37 0 0 0 50.00,87.00 L50.00,82.50 A32.5,32.5 0 0 1 50.00,17.50 Z" fill="#CF142B"/>
+        <g fill="#FFFFFF"><circle cx="43.18" cy="11.35" r="1.5"/><circle cx="30.38" cy="16.01" r="1.5"/><circle cx="19.93" cy="24.77" r="1.5"/><circle cx="13.12" cy="36.58" r="1.5"/><circle cx="13.12" cy="63.42" r="1.5"/><circle cx="19.93" cy="75.23" r="1.5"/><circle cx="30.37" cy="83.99" r="1.5"/><circle cx="43.18" cy="88.65" r="1.5"/></g>
+        <path d="M50.00,96.00 A46,46 0 0 0 50.00,4.00 L50.00,8.50 A41.5,41.5 0 0 1 50.00,91.50 Z" fill="#00732F"/>
+        <path d="M50.00,91.50 A41.5,41.5 0 0 0 50.00,8.50 L50.00,13.00 A37,37 0 0 1 50.00,87.00 Z" fill="#FFFFFF"/>
+        <path d="M50.00,87.00 A37,37 0 0 0 50.00,13.00 L50.00,17.50 A32.5,32.5 0 0 1 50.00,82.50 Z" fill="#04070F"/>
+        <path d="M56.40,4.45 A46,46 0 0 0 43.60,4.45 L45.48,17.82 A32.5,32.5 0 0 1 54.52,17.82 Z" fill="#CF142B"/>
+        <path d="M43.60,95.55 A46,46 0 0 0 56.40,95.55 L54.52,82.18 A32.5,32.5 0 0 1 45.48,82.18 Z" fill="#CF142B"/>
+        <circle cx="50" cy="50" r="32.5" fill="#FFFFFF"/>
+        </g>
+        <text x="50" y="53.2" text-anchor="middle" font-family="Lato,Arial,Helvetica,sans-serif" font-weight="700" font-size="8.6" letter-spacing=".6" fill="#1B3560">VEN / EAU</text>
+        <rect x="38.5" y="58.2" width="23" height="0.9" fill="#9AA0AA"/>
+      </svg>
+        <span class="txt">
+          <span class="t1">Cámara de Comercio</span>
+          <span class="t2">Venezuela · Emiratos Árabes Unidos</span>
+        </span>
+      </a>
+      <ul>
+        <li><a href="#quienes-somos">Quiénes somos</a></li>
+        <li><a href="#proyecto">El proyecto</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#como-trabajamos">Cómo trabajamos</a></li>
+      </ul>
+      <ul>
+        <li><a href="#afiliacion">Afiliación</a><span class="sep">·</span><a class="mail" href="mailto:membresias@caveneau.org">membresias@caveneau.org</a></li>
+        <li><a href="#junta">Comité Organizador</a><span class="sep">·</span><a class="mail" href="mailto:contacto@caveneau.org">contacto@caveneau.org</a></li>
+        <li><a href="#contacto">Contacto</a><span class="sep">·</span><a class="mail" href="mailto:direccion@caveneau.org">direccion@caveneau.org</a></li>
+      </ul>
+      <ul>
+        <li><a href="tel:+584242297427">+58 424 229 7427</a></li>
+        <li>Caracas · Venezuela</li>
+        <li>Abu Dabi · EAU</li>
+      </ul>
     </div>
-    <div class="ft-btm">
+    <div class="legal">
       <span>© 2026 Cámara de Comercio Venezuela · Emiratos Árabes Unidos</span>
-      <span>Caracas, Venezuela</span>
+      <span>caveneau.org</span>
     </div>
   </div>
 </footer>
